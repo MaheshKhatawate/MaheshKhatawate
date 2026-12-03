@@ -17,6 +17,7 @@ git push origin life
 ![](https://nirzak-streak-stats.vercel.app/?user=MaheshKhatawate&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=MaheshKhatawate&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=MaheshKhatawate&theme=0)](https://git-wrapped.com/profiles/MaheshKhatawate)
 ---
 [![](https://visitcount.itsvg.in/api?id=MaheshKhatawate&icon=0&color=0)](https://visitcount.itsvg.in)
 
